@@ -1,0 +1,1 @@
+{ "name": "claude-edit-template", "private": true, "type": "module", "scripts": { "stills": "node render.mjs stills", "video": "node render.mjs video" }, "dependencies": { "puppeteer": "^24.0.0" } }
